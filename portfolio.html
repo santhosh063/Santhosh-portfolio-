@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santhosh K's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f2f5;
+      color: #222;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 50px 20px 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.6rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin: 8px 0 12px;
+      font-size: 1.1rem;
+      font-weight: 300;
+      opacity: 0.95;
+    }
+
+    .logout-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      background: #ff4b5c;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .logout-btn:hover {
+      background: #c23616;
+    }
+
+    .profile-pic img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+      margin-top: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    nav {
+      background: #1f1c2c;
+      padding: 12px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 16px;
+      font-weight: 500;
+      font-size: 1rem;
+      padding: 6px 14px;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    section {
+      padding: 30px;
+      margin: 25px auto;
+      max-width: 900px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+
+    h2 {
+      color: #2575fc;
+      border-left: 5px solid #6a11cb;
+      padding-left: 12px;
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    p, li {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 0.9rem;
+      }
+      section {
+        padding: 20px;
+        margin: 12px;
+      }
+      h2 {
+        font-size: 1.3rem;
+      }
+      p, li {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <h1>Santhosh K's Portfolio</h1>
+    <p>Welcome to my personal website</p>
+    <div class="profile-pic">
+      <img src="santhosh.jpg" alt="Santhosh K's Photo">
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#interests">Interests</a>
+    <a href="#career">Career Aim</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <strong>Santhosh K</strong>, a passionate learner interested in technology and cybersecurity.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>BCA in Cyber Security – Hindustan Institute of Technology and Science</li>
+      <li>Schooling – Padma Adarsh School</li>
+    </ul>
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>I love exploring technology, coding, and learning how to secure systems. I also enjoy problem-solving and creative projects outside academics.</p>
+  </section>
+
+  <section id="career">
+    <h2>Career Aim</h2>
+    <p>My aim is to become a <strong>Cyber Security Expert</strong> and contribute towards making digital systems more safe and secure.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Phone:</strong> 7397313875</p>
+    <p><strong>Address:</strong> Chennai - 603103</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Santhosh K | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function logout() {
+      alert("You have logged out!");
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
